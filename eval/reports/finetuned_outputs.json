@@ -1,0 +1,142 @@
+[
+    {
+        "test_case_id": "TC-001",
+        "intent": "password_reset",
+        "user_query": "Salam, nsit l mot de passe dyali w mabghash ydkhlni l lcompte, chnou l7el?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Wa 3alaykom salam. Sift l login page, dkhul \"Forgot password\" w ghadi yb3at lik link reset. Ila ma tlach, rsl l support b email: [email@company.com]."
+    },
+    {
+        "test_case_id": "TC-002",
+        "intent": "app_crash_on_launch",
+        "user_query": "L'application kanet khdama wella, daba mn fin n9edha kanqued o tzid l ecran dyal chkra. Ash kaydir?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaam, l'cache khlli men l'background apps. Dkhul Settings > Apps > YourApp > Storage > Clear Cache. Ba3d ma drab, rj3 l'app w shuf lina session. Ila ba9a, uninstall w reinstall."
+    },
+    {
+        "test_case_id": "TC-003",
+        "intent": "local_payment_failure",
+        "user_query": "Bghit nkhless b CMI, walakin kaydokhol liya 'transaction refusee'. Ma3ritch walo f la carte dyali.",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, chkoun l'limit dyal transaction (50€ max). T2akked men cashback f l'pays daba. Ila ma tl9ach, sft lina screenshot dyal error screen w ghadi nverifyi l'issue."
+    },
+    {
+        "test_case_id": "TC-004",
+        "intent": "account_deletion",
+        "user_query": "Bghit nmsi l compte dyali kamel, kifach ndir? Wach ghadi ymse7 les donnees dyali?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Mchi l \"Delete account\" men profile > Settings > Account management, w confirmi via email. B3d ma tl9ash, rsl l login page w click \"Sign up with another email\". Ila ma kaynch, dkhul lina ticket bach nconfirmi."
+    },
+    {
+        "test_case_id": "TC-005",
+        "intent": "offline_sync_failure",
+        "user_query": "Kont offline fin lyoum, daba lkolchi mtsnai mn 3 days. Kifach n7el l sync?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, l'offline mode kaykhdam. T2akked men internet w drab \"Sync Now\" men l'app. Ila ma tl9ash, rj3 lapp w login men jdida, ghadi yb3at lik synchronisation."
+    },
+    {
+        "test_case_id": "TC-006",
+        "intent": "dark_mode_inquiry",
+        "user_query": "Wach kayn chi dark mode f l'app? L'eclat dyal chkra kan3aytni 3la",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Mshi l'Profile > Settings > Appearance, w select \"Dark Mode\". Ila ma tl9ash, update l'app l'latest version men Play Store."
+    },
+    {
+        "test_case_id": "TC-007",
+        "intent": "refund_request",
+        "user_query": "Le semaine li faqat khaless la abonnement w mkhdamch 3la la plateforme. Wash n9der ndir refund?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaam, dkhul l'Profile > Account > Subscription w ghadi tlqa \"Cancel subscription\". T2akked men confirmation email li kayn receipt refund. Ila ma tlach, ssebb lina screenshot dyal error code w n3ti l'email dyalk bach nverify."
+    },
+    {
+        "test_case_id": "TC-008",
+        "intent": "push_notifications_not_working",
+        "user_query": "Ma9bach ywselni 3la chi notification, wella settings kollchi mftou7. Ash kayn?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, dkhul Settings > Notifications > AppName w t2akked men toggle on/off. Ila ma tl9ach, clear cache w restart phone. B3d, dkhul app Settings > Notification Options w enable \"Show notifications\" for all channels."
+    },
+    {
+        "test_case_id": "TC-009",
+        "intent": "2fa_lost_device",
+        "user_query": "Kanst3ml la 2FA b SMS, walakin l telephone dyali tser9a. Kifach ndkhol l compte?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, dkhul Settings > Security > Two‑Factor Authentication w select \"Enable\". Ghadi yb3at lik code SMS bach n3awdab li katst3ml. Ila ma kaynch, rsl lina email dyalk w ghadi nverifyli code li katst3ml."
+    },
+    {
+        "test_case_id": "TC-010",
+        "intent": "data_export",
+        "user_query": "Bghit n-download les donnees dyali kamla. Wach possible? Ch7al men temps ykhtoss?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, l'export kayn khatmsh f 2-3 d9ayeq. Ila ma tl9ash, drab \"Clear data\" w restart app. Ila ba9a, reinstall latest version men Play Store."
+    },
+    {
+        "test_case_id": "TC-011",
+        "intent": "language_switch",
+        "user_query": "L'app kat3rd b francais. Wach n9der nwwel l'arabe wella l'anglais?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaam, dkhul Settings > Language & Region, select \"Arabic\" w \"English\". Ila ma kaynch, update l'app version men Play Store. Ba3d ma t2akked men settings, app katb9a ba3d b language Arabic."
+    },
+    {
+        "test_case_id": "TC-012",
+        "intent": "email_change",
+        "user_query": "Rghit nbdel l'email dyali l email ljadid, walakin kayji mghoul email confirmation. Ash l'mochkil?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, dkhul Settings > Account > Email & Password, w klik \"Reset password\". Ghadi yb3at lik code verification men SMS. Ila ma tl9ach code, rasseel lina screenshot dyalk l'issue."
+    },
+    {
+        "test_case_id": "TC-013",
+        "intent": "invoice_request",
+        "user_query": "Bghit la facture dyal le paiement li khaless last month, fin n9der nl9aha?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, l'factura ghadi tlqa 3d ma kaynch l'paiement. Dkhol app > Profile > Billing > View Invoice, w klik \"Download PDF\". Ghadi yb3at lik pdf file, dkhul website dyalk w klik \"Download invoice\". Ila ba9a, ssebb receipt number w email jdida."
+    },
+    {
+        "test_case_id": "TC-014",
+        "intent": "network_slowdown",
+        "user_query": "L'internet dyali machi mzyan m3aya. L'app katjhi mchita. Wach mn la plateforme wella 3la lcoute dyali?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaam, l'issue kayn ma tl9ach. T2akked men Wi‑Fi settings: Settings > Wi‑Fi > Advanced > Disable power saving mode. B3d, dkhul Settings > Network & internet > Wi‑Fi > Change channel to the one closest to yours. Ila ba9a, n9i cache w data, w restart phone."
+    },
+    {
+        "test_case_id": "TC-015",
+        "intent": "suspicious_login",
+        "user_query": "L9it wa7ed mconnecti mn Casa Blanca w ma kntsh hna. Wach khassni ndir chi7aja?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, chkoun l'password li katstah tkteb ila kayn kanj lia. Ila ba9a l'moshkil, dkhul l'app Settings > Account > Reset password w ghadi ysend lik code SMS. Ila ma tl9ash, nzel lina screenshot dyal error screen w ghadi ncontacti support."
+    },
+    {
+        "test_case_id": "TC-016",
+        "intent": "invite_team_member",
+        "user_query": "Khasni nzid des colleagues f la plateforme. Kifach n'envoyihom liha? 3ndhom Free plan wella khass Plan?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, l'kolleague kayn ma tl9atch l'account dyali. T2akked men profile > Settings > \"Add colleague\" w ghadi yb3at lik code SMS verification bach n'connecti. Ila ma khdemch, rasseel email support@company.com w nverifyi code."
+    },
+    {
+        "test_case_id": "TC-017",
+        "intent": "backup_restore",
+        "user_query": "Installit l'app 3la telephone jdid, w bghit nrestori les fichiers dyali. Wach possible?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaam, dkhul Settings > Apps > AppName > Storage > Clear Cache. Ba3d men hadchi, reinstall app men Play Store. Ila ma tl9atch, uninstall w reinstall latest version."
+    },
+    {
+        "test_case_id": "TC-018",
+        "intent": "cancel_subscription",
+        "user_query": "Bghit nml le abonnement le month jay. Kifach? Wach ghadi ntl3 3la l'awal?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, dkhul Settings > Account > Subscription w select \"Cancel subscription\". Ghadi yb3at lik email confirmation w ma tl9ash l'payment. Ila ma kaynch, rsl lina screenshot dyal error code."
+    },
+    {
+        "test_case_id": "TC-019",
+        "intent": "file_upload_error",
+        "user_query": "Kansift l fichier PDF wla fiha 'upload failed, file too large'. Ch7al howa l maximum?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, max size kayn 5MB. B3d ma drab upload, dkhul Settings > Upload > Change file type w select 'PDF/A'. Ila ma tl9ach PDF, try converti men service cloud w download again."
+    },
+    {
+        "test_case_id": "TC-020",
+        "intent": "talk_to_human",
+        "user_query": "Bghit nhadder b chi wa7ed bach nhdder bih, wach kayn chi wa7ed f Marrakech?",
+        "model_identifier": "qwen2.5-1.5b-darija-lora-v2",
+        "raw_output": "Slaama, l'compte ghadi yb3at lik 2FA (two-factor authentication) men SMS. T2akked men phone li katst3ml tkhol l'email li ghadi nssaym. Ila ma kaynach, dkhul l'app > Settings > Security > Two-Step Verification w active."
+    }
+]

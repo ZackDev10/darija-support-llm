@@ -1,0 +1,29 @@
+# Secrets & environment variables
+.env
+.env.*
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Heavy model weights & archives (hosted on Hugging Face Hub)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.zip
+darija-lora-adapter/final/tokenizer.json
+darija-lora-adapter/checkpoint-*/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.crush/
+.DS_Store
+Thumbs.db

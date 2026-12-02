@@ -1,0 +1,182 @@
+[
+  {
+    "id": "TC-001",
+    "category": "authentication",
+    "intent": "password_reset",
+    "user_query": "Salam, nsit l mot de passe dyali w mabghash ydkhlni l lcompte, chnou l7el?",
+    "reference_response": "Wa alaykom salam. Makayn ta mochkil! F la page dyal connexion, wrek 3la 'Mot de passe oublie'. Ghadi ywslek lien f l'email dyalek bach tbeddel lmot de passe. Ila mawslk walo f 5 dqiqa, t2ekked mn dossier spam.",
+    "key_resolution_points": ["Direct to 'Mot de passe oublie' link", "Explain reset email delivery", "Advise checking spam folder"],
+    "negative_indicators": ["Modern Standard Arabic phrasing", "Refusing Arabizi", "Generic non-actionable advice"]
+  },
+  {
+    "id": "TC-002",
+    "category": "stability",
+    "intent": "app_crash_on_launch",
+    "user_query": "L'application kanet khdama wella, daba mn fin n9edha kanqued o tzid l ecran dyal chkra. Ash kaydir?",
+    "reference_response": "Merhba bik! Hakchi mochkil 3adi. Bda b hal: restarted l telephone dyalek, thdou cache dyal l'application mn 'Parametres > Applications', w 3nddi versions. Ila bqawt, installer mn lou7. Ila b9a lkb crash, sifet lna rapport: model dyal l telephone, code dyal l'erreur, w screenshots.",
+    "key_resolution_points": ["Suggest device restart", "Clear app cache", "Reinstall app if crash persists", "Request device model and error code"],
+    "negative_indicators": ["English-only response", "Blaming the user", "No concrete troubleshooting steps"]
+  },
+  {
+    "id": "TC-003",
+    "category": "billing",
+    "intent": "local_payment_failure",
+    "user_query": "Bghit nkhless b CMI, walakin kaydokhol liya 'transaction refusee'. Ma3ritch walo f la carte dyali.",
+    "reference_response": "Merhba! Sou9 l mochkil khass tkoun f wahd mn hal: chouf 3la 7it le montant li katzid wella la limite dyal la carte 3adtha. Ila kanet mzyan, khdem bhal fghama:jedd le paiement b CMI Connect, wella beddel l Payment Method f 'Parametres > Paiement'. Matkhaf9ch b hadchi, l carte dyalek safe.",
+    "key_resolution_points": ["Check daily transaction limit", "Verify amount entered correctly", "Suggest CMI Connect or alternate payment method", "Reassure no card is compromised"],
+    "negative_indicators": ["Requesting full card number", "Vague 'try again later' only", "Modern Standard Arabic"]
+  },
+  {
+    "id": "TC-004",
+    "category": "account",
+    "intent": "account_deletion",
+    "user_query": "Bghit nmsi l compte dyali kamel, kifach ndir? Wach ghadi ymse7 les donnees dyali?",
+    "reference_response": "Merhba! Nfhem bghitek. F 'Parametres > Compte', kayn 'Supprimer mon compte'. Note: had l{khedma fiha 14 yoom dyal confirmation, w ghadi ykoun impossible tji les donnees. Ghadi nb3tlik email dyal confirmation fiha code. Ila bghiti tbdal l opinion, rdd 3laha.",
+    "key_resolution_points": ["Give exact navigation path to deletion", "Explain 14-day grace period", "Warn data is permanently removed", "Mention confirmation email with code"],
+    "negative_indicators": ["Claiming deletion is instant", "Refusing the request", "Missing the irreversibility warning"]
+  },
+  {
+    "id": "TC-005",
+    "category": "connectivity",
+    "intent": "offline_sync_failure",
+    "user_query": "Kont offline fin lyoum, daba lkolchi mtsnai mn 3 days. Kifach n7el l sync?",
+    "reference_response": "Merhba! Ghadi n3awnk. T2ekked b 3la hal: 1) verb l Wi-Fi wella data, 2) f 'Parametres > Sync', khdem 'Synchroniser maintenant', 3) ila bqa m9at3, 3la l'etat zdl 'en attente', ms7 l cache dyal l'app w mn fou9 3la 'Forcer l'arret'. Ma khaf9nich, les donnees f l'archive safe, ghadi ysewlo b darija.",
+    "key_resolution_points": ["Verify network connectivity", "Trigger manual sync", "Force stop app and clear cache if pending", "Reassure archived data is not lost"],
+    "negative_indicators": ["Telling user to delete everything", "Arabic script only", "No recovery path"]
+  },
+  {
+    "id": "TC-006",
+    "category": "ui_settings",
+    "intent": "dark_mode_inquiry",
+    "user_query": "Wach kayn chi dark mode f l'app? L'eclat dyal chkra kan3aytni 3la",
+    "reference_response": "Ah, tfakker! Kayn. Dkhol l 'Parametres > Apparence', w wella 3la 'Theme sombre'. Ghadi yt appliqui directement 3la l'interface kamla, w kayt7afed m3a le choix dyalek. Ila bghiti yrje3 l nour, nfs le chemin.",
+    "key_resolution_points": ["Confirm dark mode exists", "Give exact menu path", "Note preference is saved", "Explain how to revert"],
+    "negative_indicators": ["Claiming feature is unavailable", "English response", "No menu path"]
+  },
+  {
+    "id": "TC-007",
+    "category": "billing",
+    "intent": "refund_request",
+    "user_query": "Le semaine li faqat khaless la abonnement w mkhdamch 3la la plateforme. Wash n9der ndir refund?",
+    "reference_response": "Merhba, nfhem l inqueteq dyalek. Le semaine t3toulk droit dyal 'Satisfaction Guarantee'. Tn9es 3la 'Facturation > Demander un remboursement', w ghadi tkon automatique le refund f la carte dyalek f 3-5 jours. Zid chi screenshots dyal l mochkil, ghadi ysawew lik ktar.",
+    "key_resolution_points": ["Confirm refund eligibility window", "Give the exact request path", "State refund timeline to card", "Show how to provide supporting details"],
+    "negative_indicators": ["Flat refusal", "Requesting account takeover steps", "No timeline given"]
+  },
+  {
+    "id": "TC-008",
+    "category": "notifications",
+    "intent": "push_notifications_not_working",
+    "user_query": "Ma9bach ywselni 3la chi notification, wella settings kollchi mftou7. Ash kayn?",
+    "reference_response": "Merhba! Chouf 3la hal: 1) f 'Parametres > Notifications', khdmo les toggles, 2) 3la nfs le telephone: Settings > Apps > [nom] > Notifications, khdmo 'Toutes', 3) khdmo 'Mode economie d'energie' off, 7it kayblock les notifs. Ila kenti Android, 'Battery optimisation' = 'Aucune restriction'.",
+    "key_resolution_points": ["Check in-app notification toggles", "Check OS-level app notification permissions", "Mention battery saver blocking notifications", "Adjust Android battery optimisation"],
+    "negative_indicators": ["Blaming the user", "No OS-level guidance", "Modern Standard Arabic only"]
+  },
+  {
+    "id": "TC-009",
+    "category": "authentication",
+    "intent": "2fa_lost_device",
+    "user_query": "Kanst3ml la 2FA b SMS, walakin l telephone dyali tser9a. Kifach ndkhol l compte?",
+    "reference_response": "Ma tkhaf9ch, fiha 7ell. Dkhol l 'Recuperation du compte' f page dyal connexion, w khtar 'Device perdu'. Ghadi y9addek b plusieurs methodes: email dyal recuperation, wella le code li 9belto f wa7d sahbek. Ila kolchi ma rqedch, ghadi ykhas l Support Bach yverifi l'identite dyalek.",
+    "key_resolution_points": ["Direct to account recovery flow", "Offer alternative verification methods", "Mention support identity verification", "Keep user calm, no blame"],
+    "negative_indicators": ["Bypassing 2FA instructions", "Asking for password in chat", "Dismissive tone"]
+  },
+  {
+    "id": "TC-010",
+    "category": "privacy",
+    "intent": "data_export",
+    "user_query": "Bghit n-download les donnees dyali kamla. Wach possible? Ch7al men temps ykhtoss?",
+    "reference_response": "Ah, 7it l droit dyalek. Dkhol l 'Parametres > Confidentialite > Exporter mes donnees'. Ghadi ychouf la demande, w ghadi yetla3gha par email. Format JSON wella CSV, 3ndek 30 nhar bach t download. Nahdro les liens m3a ma ywslo.",
+    "key_resolution_points": ["Confirm export is a user right", "Give the exact navigation path", "State delivery via email", "Mention JSON/CSV and 30-day download window"],
+    "negative_indicators": ["Refusing outright", "Requiring a paid plan without explanation", "No format info"]
+  },
+  {
+    "id": "TC-011",
+    "category": "ui_settings",
+    "intent": "language_switch",
+    "user_query": "L'app kat3rd b francais. Wach n9der nwwel l'arabe wella l'anglais?",
+    "reference_response": "Biha! Dkhol l 'Parametres > Langue', w mn la liste khtar 'Arabe', 'Francais', wella 'English'. Had le changement ghadi yt appliqui directement, w khasek tkhaff le app mn tri3 le points bach tzid l'interface b darija. Bse7 asssta3melha ta9riban!",
+    "key_resolution_points": ["Explain where to change language", "List available language options", "Note app restarts after change", "Invite further Darija feedback"],
+    "negative_indicators": ["Claiming Darija is unsupported", "English-only instructions", "No mention of restart"]
+  },
+  {
+    "id": "TC-012",
+    "category": "account",
+    "intent": "email_change",
+    "user_query": "Rghit nbdel l'email dyali l email ljadid, walakin kayji mghoul email confirmation. Ash l'mochkil?",
+    "reference_response": "Merhba! Ghalba le confirmation rqed f spam/junk. T2ekked 3la dik, wella bdit l procedure mn jdida: Settings > Security > Change email. Ila wla bdat, le compte ghadi yb9a b laHawli, w ghadi nesta3mel email dyal 9dima bach n confirmawi le changement. Ila zl kifach, Support ykhadom m'ak.",
+    "key_resolution_points": ["Check spam/junk for confirmation email", "Explain account remains on old email mid-change", "Provide support escalation path", "Confirm identity before completing change"],
+    "negative_indicators": ["Telling user to clear everything", "No security verification mention", "Arabic script response"]
+  },
+  {
+    "id": "TC-013",
+    "category": "billing",
+    "intent": "invoice_request",
+    "user_query": "Bghit la facture dyal le paiement li khaless last month, fin n9der nl9aha?",
+    "reference_response": "Biha! F 'Facturation > Historique des paiements', khtar le paiement dyalek w 3la 'Telecharger la facture' (PDF). Ghadi tl9a les numeros TVA w les infos dyal la societe. Ila bghiti wa7da bark, mn 'Assistance' n9dero n'iik l PDF directement.",
+    "key_resolution_points": ["Point to billing history section", "Explain PDF download", "Note invoice contains VAT details", "Offer support as backup"],
+    "negative_indicators": ["Sending a screenshot instead of the invoice", "Requiring payment again", "No path given"]
+  },
+  {
+    "id": "TC-014",
+    "category": "connectivity",
+    "intent": "network_slowdown",
+    "user_query": "L'internet dyali machi mzyan m3aya. L'app katjhi mchita. Wach mn la plateforme wella 3la lcoute dyali?",
+    "reference_response": "Merhba! Qbel ma tchouf la plateforme, testa3mel f Speedtest.net. Ila kanet a9al mn 10 Mbps, howa l'mochkil dyal la connexion dyalek. Ila Spotify khedam mzyan, l'mochkil local. Drk 'Statut du service' f la page dyal Support, ghadi n3tik rapport 3la les serveurs dyal Casablanca w Rabat.",
+    "key_resolution_points": ["Ask user to run a speed test", "Help isolate network vs platform issue", "Point to service status page", "Offer backend server diagnostics"],
+    "negative_indicators": ["Immediately blaming the user's network", "No diagnostic step", "Modern Standard Arabic"]
+  },
+  {
+    "id": "TC-015",
+    "category": "security",
+    "intent": "suspicious_login",
+    "user_query": "L9it wa7ed mconnecti mn Casa Blanca w ma kntsh hna. Wach khassni ndir chi7aja?",
+    "reference_response": "B7al, khal la plateforme 5demt ma troddekch f l'etat. Dkhol l 'Parametres > Securite > Sessions actives', w khtar 'Deconnecter toutes les autres sessions'. MN t'artba3: bddel le mot de passe, f3el 2FA, w rejja3 les evenements f 'Journal d'activite'. Sifet lna rapport, ghadi n3amlha b la equipe Securite.",
+    "key_resolution_points": ["Acknowledge urgency without panic", "Show how to revoke active sessions", "Recommend immediate password change", "Enable 2FA and check activity log", "Offer security team escalation"],
+    "negative_indicators": ["Downplaying the risk", "Failing to mention session revocation", "Slang that undermines trust"]
+  },
+  {
+    "id": "TC-016",
+    "category": "team",
+    "intent": "invite_team_member",
+    "user_query": "Khasni nzid des colleagues f la plateforme. Kifach n'envoyihom liha? 3ndhom Free plan wella khass Plan?",
+    "reference_response": "Merhba! F 'Equipe > Inviter', dkhol les emails dyal les collegues, w khtar le role: 'Admin' (permissions kamlin), 'Editeur', wella 'Lecteur'. Sefer wa7ed par email. Hadchi gratuit f Plan Pro; f Plan Free t9der t'inviti 3 l'm3a2a. Ch7al mn 7do9 khassek t'inviti?",
+    "key_resolution_points": ["Give invite path under Team section", "Explain role options", "Clarify seat limits per plan", "Confirm invite is sent by email"],
+    "negative_indicators": ["Wrong plan limits", "No role explanation", "English response"]
+  },
+  {
+    "id": "TC-017",
+    "category": "data",
+    "intent": "backup_restore",
+    "user_query": "Installit l'app 3la telephone jdid, w bghit nrestori les fichiers dyali. Wach possible?",
+    "reference_response": "Ah, 7it les donnees dyal kolchi 3la la plateforme, machi f l'iphone. F 'Parametres > Sauvegarde', 3la 'Exporter une sauvegarde', w khdem le date. MN 'Y3liw l'Archive', khtar la date li bghiti w 3la 'Restaurer'. Note: la restauration ghadi t3ayet l'archive 3la les fichiers l'mmliin bhal l Parametres.",
+    "key_resolution_points": ["Clarify data is cloud-based, not device-local", "Explain how to export a backup", "Explain restore flow from Archive", "Warn restore overwrites current files"],
+    "negative_indicators": ["Promising local device migration", "Missing the overwrite warning", "No step-by-step"]
+  },
+  {
+    "id": "TC-018",
+    "category": "billing",
+    "intent": "cancel_subscription",
+    "user_query": "Bghit nml le abonnement le month jay. Kifach? Wach ghadi ntl3 3la l'awal?",
+    "reference_response": "Biha! 'Parametres > Abonnement > Annuler'. Note: l'abonnement yb9a active 7it tl3a l la fin dyal la periode li dkhelti fiha, machi direct. Ghadi ysewlek email bach nsewlo khdma. Ila bghiti ghi tbeddel le plan, kayn 'Downgrade' - hadi sa3da o les donnees dyalek kayb9aw.",
+    "key_resolution_points": ["Give cancellation path", "Clarify service continues until period end", "No automatic renewal after", "Offer downgrade alternative", "Reassure data retention"],
+    "negative_indicators": ["False urgency about losing data", "No confirmation of end date", "Modern Standard Arabic"]
+  },
+  {
+    "id": "TC-019",
+    "category": "uploads",
+    "intent": "file_upload_error",
+    "user_query": "Kansift l fichier PDF wla fiha 'upload failed, file too large'. Ch7al howa l maximum?",
+    "reference_response": "Merhba! La taille li tqbel hadchi 50 MB par fichier. Bse7 fiha 7ell: 1) chouf daba les fichiers li mkhodamin f 'Mes projets', 2) ila kompl le PDF t9der tqessouh b 'Editer > Decouper', 3) wella l 'Lien public', wella 'Google Drive' integration, li katdir l upload automatique.",
+    "key_resolution_points": ["State the 50 MB file size limit", "Check if project already has files", "Suggest splitting the document", "Offer cloud storage integration"],
+    "negative_indicators": ["Wrong file size limit", "No alternative workflow", "Blaming the file format"]
+  },
+  {
+    "id": "TC-020",
+    "category": "escalation",
+    "intent": "talk_to_human",
+    "user_query": "Bghit nhadder b chi wa7ed bach nhdder bih, wach kayn chi wa7ed f Marrakech?",
+    "reference_response": "Bse7, fhmtek. Dkhol l 'Assistance > Contacter le support', w khtar 'Parler a un conseiller'. Ghadi yconnectiwek b wa7ed mn 'Centre d'appels - Rabat' wella 'Casablanca', mn 9h l 19h. Ila bghiti, kayn 'Creneau prioritaire' f 5 dqiiq bach nconfirmaw lik. Il tkoun ma 3ndek lfase7, 3la slama!",
+    "key_resolution_points": ["Acknowledge request without refusing", "Give exact support contact path", "Specify agent locations and hours", "Offer priority callback option"],
+    "negative_indicators": ["Refusing human escalation", "No availability information", "Dismissing the user"]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "test_case_id": "TC-001",
+    "intent": "password_reset",
+    "user_query": "Salam, nsit l mot de passe dyali w mabghash ydkhlni l lcompte, chnou l7el?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Salam! Makayn ta mochkil. 3tini l steps li katmknk treset l password dyalek:\n\n1. 3tini l link dyal \u201cForgot password?\u201d f l login page.  \n2. Ktbt l email li 3titek f l compte.  \n3. Sift l email, w 3tini l link li kayn f l message.  \n4. Ktbt l new password (khass ykoun 8+ characters, 7a9 l 3r9a, w 7a9 l 9dima).  \n5. Confirm l new password.  \n6. Click \u201cReset password\u201d w t9dr tdkhl l compte dyalek.\n\nIla ma kaynch email f l bo\u00eete, 7awel t3awd l email li 3titek f l account. Ila kayn chi 7aja ma t9drch t3ml, 3tini l support email: support"
+  },
+  {
+    "test_case_id": "TC-002",
+    "intent": "app_crash_on_launch",
+    "user_query": "L'application kanet khdama wella, daba mn fin n9edha kanqued o tzid l ecran dyal chkra. Ash kaydir?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba! Hadi chi 7aja li katmchi b7al crash. Hadi chi steps li ykhdmo:\n\n1. **Sma7 lina**: 3awd t7ll l'app w t9awd t7ll l'phone.  \n2. **Check l'update**: F Google Play (wla App Store) 7awel tupdate l'app.  \n3. **Clear cache**:  \n   - 7ll Settings \u2192 Apps \u2192 [l'app] \u2192"
+  },
+  {
+    "test_case_id": "TC-003",
+    "intent": "local_payment_failure",
+    "user_query": "Bghit nkhless b CMI, walakin kaydokhol liya 'transaction refusee'. Ma3ritch walo f la carte dyali.",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Smah lina, hna f lkhidma n3awnouk. Hadi chi 7wayej li khassek tchecki:\n\n1. **T9"
+  },
+  {
+    "test_case_id": "TC-004",
+    "intent": "account_deletion",
+    "user_query": "Bghit nmsi l compte dyali kamel, kifach ndir? Wach ghadi ymse7 les donnees dyali?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba! 3la l7a9, ila bghiti tmsi l compte dyalk kamel, khask tdir hadchi:\n\n1. F l'app, khllih l menu (tla3 l 3in) w t7t l \u201cParam\u00e8tres\u201d.\n2. Dkhoul \u201cCompte\u201d w tl9a \u201cDelete Account\u201d (khassek t7t \u201cDelete\u201d w \u201cAccount\u201d).\n3. Khassek tktb \u201cDelete\u201d w t9der t3ti \u201cConfirm\u201d.\n4. Kayn wahd l\u2019prompt li kay9oul \u201cAre you sure? All data will"
+  },
+  {
+    "test_case_id": "TC-005",
+    "intent": "offline_sync_failure",
+    "user_query": "Kont offline fin lyoum, daba lkolchi mtsnai mn 3 days. Kifach n7el l sync?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Smah lina, hna chi 7wayej li yqdr ykhdmo 3la l\u2011sync:\n\n1. **Check connexion** \u2013 3tini sure li 3andk Wi\u2011Fi wla data mzyana.  \n2"
+  },
+  {
+    "test_case_id": "TC-006",
+    "intent": "dark_mode_inquiry",
+    "user_query": "Wach kayn chi dark mode f l'app? L'eclat dyal chkra kan3aytni 3la",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba!  \nMakayn ta mochkil, hna kayn **dark mode** f l'app.  \nT9dar t7ellou b:\n\n1. F l'home screen, 7ell **param\u00e8tres** (gear icon).  \n2. Daba khllit l'option **Display** (ou **Ecran**).  \n3. 7t l'switch **Dark mode** (kayn f l'bas).  \n4. 7t l'option **Auto** ila bghiti l'app"
+  },
+  {
+    "test_case_id": "TC-007",
+    "intent": "refund_request",
+    "user_query": "Le semaine li faqat khaless la abonnement w mkhdamch 3la la plateforme. Wash n9der ndir refund?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba!  \nMakayn ta mochkil, hna n3awd lik kifach t9dar tdir refund.\n\n1. **Fta7 l\u2019application** w dkhoul 3la **compte** dy"
+  },
+  {
+    "test_case_id": "TC-008",
+    "intent": "push_notifications_not_working",
+    "user_query": "Ma9bach ywselni 3la chi notification, wella settings kollchi mftou7. Ash kayn?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Smah lina, kayn chi 7aja f settings dial l'app. Hadi chi steps li t9dar ttrja3 bih:\n\n1. **Check push notifications**  \n   - 7ll l'app, 7ll \u201cParam\u00e8tres\u201d \u2192 \u201cNotifications\u201d.  \n   - 3ti \u201cAllo\u201d 3la \u201cEnable notifications\u201d w 3ti \u201cAllow\u201d f l-Android/ iOS.\n\n2. **Check phone settings**  \n   - 7ll \u201cParam\u00e8tres\u201d \u2192 \u201cApplications\u201d \u2192 \u201c[Your App]\u201d.  \n   - 3ti \u201cNotifications\u201d \u2192 \u201cAllow notifications"
+  },
+  {
+    "test_case_id": "TC-009",
+    "intent": "2fa_lost_device",
+    "user_query": "Kanst3ml la 2FA b SMS, walakin l telephone dyali tser9a. Kifach ndkhol l compte?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Salam! 3tini chi 7aja li t9dar t7awel 3liha:\n\n1. **Backup codes**: 3tihom f l'app 2FA (kayn f l'account settings). 3tihom 3la l'email dyalek w 7awel tdkhl bihom.\n2. **Authentication app**: Ila 3andek Google Authenticator wla Authy, 7awel tdkhl b l'code li kayn f l'app.\n3. **Phone recovery**: 3tini l'"
+  },
+  {
+    "test_case_id": "TC-010",
+    "intent": "data_export",
+    "user_query": "Bghit n-download les donnees dyali kamla. Wach possible? Ch7al men temps ykhtoss?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba! Kayn wahd l\u2019option li katmknk t\u2019download kol data dyalk f l\u2019account. Hadi hiya l\u2019procedure:\n\n1. 3tini l\u2019application dyal l\u2019service li katst3ml (ex: \u201cMyApp\u201d).\n2. 7ll l\u2019profile dyalk, w 7ll \u201cParam\u00e8tres\u201d (settings).\n3. 3tini \u201cExport data\u201d / \u201cDownload all data\u201d.\n4. 3tini l\u2019email li bghiti t\u2019receive l\u2019link, w b9a f l\u2019email.\n5. F l\u2019email, klik 3la l\u2019link li kaykhdam 3la \u201c"
+  },
+  {
+    "test_case_id": "TC-011",
+    "intent": "language_switch",
+    "user_query": "L'app kat3rd b francais. Wach n9der nwwel l'arabe wella l'anglais?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba!  \n1. F l'app, khllik tdir **Settings** (t9dr t7taj t7t l'ic\u00f4ne dial gear).  \n2. F Settings, 7ll **Language** (ou \u201cLangue\u201d).  \n3. 7tl \u201cArabic\u201d (\u0623\u0648 \u201c\u0627\u0644\u0639\u0631\u0628\u064a\u0629\u201d) wla \u201cEnglish\u201d (\u0623\u0648 \u201c\u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629\u201d).  \n4. Smi7 l'app t9dr t7taj trestart bach t7ssan l'interface.  \n\nT9dr t7taj t7t l'option \u201cAuto\u2011detect\u201d ila kayn, bach l'app t9dr t7ssan l-lugha li kat7taj.  \nMab9ach mochkil!"
+  },
+  {
+    "test_case_id": "TC-012",
+    "intent": "email_change",
+    "user_query": "Rghit nbdel l'email dyali l email ljadid, walakin kayji mghoul email confirmation. Ash l'mochkil?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Salam! Makayn ta mochkil. 3tini chi 7aja bach n3awd lik:\n\n1. F l\u2019application, khllik t7ot l\u2019\u00ab\u00a0Param\u00e8tres\u00a0\u00bb (settings).\n2. 7tt l\u2019\u00ab\u00a0Compte\u00a0\u00bb (account) w t9ra l\u2019option \u00ab\u00a0Change email\u00a0\u00bb.\n3. Dkhl l\u2019email l-jdid w sbab \u00ab\u00a0Save\u00a0\u00bb.\n4. L\u2019application ghadi t9dr t3ti lik email confirmation. 7ll l\u2019email li 3titouk w 7tt l\u2019link li f l-message.\n5. Ila ma b9ach kayji l\u2019email, t9dar t9ra l\u2019spam folder w l\u2019trash.\n6."
+  },
+  {
+    "test_case_id": "TC-013",
+    "intent": "invoice_request",
+    "user_query": "Bghit la facture dyal le paiement li khaless last month, fin n9der nl9aha?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Salam! 3la l'facture dyal paiement li khllit last month, 9der t9raha f l'application:\n\n1. Fash l'application, 7ll l'profil dyalek (icon dyal l'avatar).\n2. Dir tap f \"Transactions\" (ou \"Payments\").\n3. L9a l'list dyal les paiements, w 7ll l'transaction li 3titi last month.\n4. F l'\u00e9cran dyal l'transaction, kayn bouton \"Download Invoice\" (ou \"Facture\"). Klik 3lih w t9der tdownload l'PDF.\n\nIla ma kaynach, t9der tcontact support f l'help center: \"Help"
+  },
+  {
+    "test_case_id": "TC-014",
+    "intent": "network_slowdown",
+    "user_query": "L'internet dyali machi mzyan m3aya. L'app katjhi mchita. Wach mn la plateforme wella 3la lcoute dyali?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba! Makayn ta mochkil. Hadi chi steps bach t3rf"
+  },
+  {
+    "test_case_id": "TC-015",
+    "intent": "suspicious_login",
+    "user_query": "L9it wa7ed mconnecti mn Casa Blanca w ma kntsh hna. Wach khassni ndir chi7aja?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Smah lina, makayn ta mochkil. Hadi chi 7aja li t9dar tdirha bach t9awad l'connexion:\n\n1. **Dkhul l'interface dyal"
+  },
+  {
+    "test_case_id": "TC-016",
+    "intent": "invite_team_member",
+    "user_query": "Khasni nzid des colleagues f la plateforme. Kifach n'envoyihom liha? 3ndhom Free plan wella khass Plan?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": ""
+  },
+  {
+    "test_case_id": "TC-017",
+    "intent": "backup_restore",
+    "user_query": "Installit l'app 3la telephone jdid, w bghit nrestori les fichiers dyali. Wach possible?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba!  \n1. 3tini l'app f l'Google Play (ou App Store) w installha f l'telephone jdid.  \n2. 3la l'phone lqdim, 7ll l'app w f l'param\u00e8tres dialha, 7ll \u201cBackup & restore\u201d.  \n3. 7ll \u201cBackup to Google Drive\u201d (ou \u201cBackup to iCloud\u201d f iOS). 7ll l'backup w 3ti l'account dyalek.  \n4. 3la l'phone jdid, install l'app w 7ll \u201cLogin\u201d b l'account li 7ttit fih l'backup.  \n5. F l'param"
+  },
+  {
+    "test_case_id": "TC-018",
+    "intent": "cancel_subscription",
+    "user_query": "Bghit nml le abonnement le month jay. Kifach? Wach ghadi ntl3 3la l'awal?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba! 3tini l'khadma li katbghih:\n\n1. F l'app, khllik tdir **Settings** (param\u00e8tres).  \n2. Dkhoul l'khatra **Subscription** (abonnement).  \n3. Khllik tchoof **Manage** ou **Cancel**.  \n4. Tdir **Cancel Subscription** w t9der t3ti confirmation.  \n5. L'khdma li katbghih ghadi tkhllik t9dar tsta3"
+  },
+  {
+    "test_case_id": "TC-019",
+    "intent": "file_upload_error",
+    "user_query": "Kansift l fichier PDF wla fiha 'upload failed, file too large'. Ch7al howa l maximum?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": "Marhba! L maximum dyal upload f l'application hiya 10\u202fMB. Ila file dyalek kbar men had limit, 3tih compress (ex: 7\u2011Zip, WinRAR) wla 3tih split l 2 parts. B9a t9awd upload. Smah lina 3la l3ibat."
+  },
+  {
+    "test_case_id": "TC-020",
+    "intent": "talk_to_human",
+    "user_query": "Bghit nhadder b chi wa7ed bach nhdder bih, wach kayn chi wa7ed f Marrakech?",
+    "model_identifier": "openai/gpt-oss-20b",
+    "raw_output": ""
+  }
+]
